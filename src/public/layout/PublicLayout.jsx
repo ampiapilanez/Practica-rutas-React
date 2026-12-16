@@ -1,3 +1,4 @@
+import { NavBar } from "../component/comun/NavBar"
 
 export const PublicLayout = () => {
   return (
@@ -5,6 +6,8 @@ export const PublicLayout = () => {
       <header>
         <p>Encabezado Autenticacion</p>
       </header>
+      
+      <NavBar/>
 
       <main>
         <Outlet />
