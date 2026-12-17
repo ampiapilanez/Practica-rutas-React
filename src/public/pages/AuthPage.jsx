@@ -1,35 +1,24 @@
 
 import { useContext } from "react"
-import { Outlet } from "react-router"
 import { AuthContext } from "../../context/AuthContext"
+import { NavBar } from "../component/comun/nav/NavBar"
+import { Register } from "../component/auth/Register"
+import { Login } from "../component/auth/Login"
+import { Outlet } from "react-router"
+
 
 export const AuthPage = () => {
 
-  const { isLoged, logout, login, user } = useContext(AuthContext)
   const usuario = {
-  name: "Pepe",
-  rol: "admin"
-}
-
-login(usuario)
+    name: "Pepe",
+    rol: "admin"
+  }
 
   return (
-    <div>
-      <h1>Login Page</h1>
-      <p>
-        Estado de sesión: {isLoged ? "Conectado" : "Desconectado"}
-      </p>
-
-      <button onClick={() => login(usuario)}>
-        Iniciar sesión
-      </button>
-
-      <button onClick={logout}>
-        Cerrar sesión
-      </button>
-
-      <Outlet />
-
-    </div>
+    <>
+    <NavBar/> 
+    
+    <Outlet/>
+    </>
   )
 }

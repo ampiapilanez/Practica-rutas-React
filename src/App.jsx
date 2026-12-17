@@ -21,6 +21,7 @@ function App() {
         {/* ZONA PUBLICA */}
 
       <Route path="/" element={<HomePage />} />
+      <Route path="/index" element={<HomePage />} />
 
       <Route element={<AuthPage />}>
         <Route path="register" element={<Register />} />
